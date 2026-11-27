@@ -1,4 +1,4 @@
-# `@forxiucn/secops-reporter`
+# `@nullbug/secops-reporter`
 
 > 中英双语、证据分级的 Bitrise 风格安全事件报告模板（DeepSeek Harness 插件）。
 > A bilingual (EN / 中文), evidence-graded Bitrise-style security-incident report
@@ -18,8 +18,8 @@ the plugin's default entry lives in Settings, and the sidebar entry is optional.
 ## 安装 / Install
 
 ```sh
-dsh plugin add @forxiucn/secops-reporter
-# 桌面端：插件页 → 添加插件 → 输入 @forxiucn/secops-reporter → 安装
+dsh plugin add @nullbug/secops-reporter
+# 桌面端：插件页 → 添加插件 → 输入 @nullbug/secops-reporter → 安装
 ```
 
 装完即出现在「设置 → 安全事件报告」页。客户端模块是新的 JS 代际，**装完请重启一次
@@ -33,7 +33,7 @@ Installing loads a settings page. The client half is a new JS generation, so
 ### 生成报告 / Render a report
 
 ```js
-import { renderSecurityReport, DEFAULT_DATA } from '@forxiucn/secops-reporter/template';
+import { renderSecurityReport, DEFAULT_DATA } from '@nullbug/secops-reporter/template';
 
 // 单语言 / single language:
 const en = renderSecurityReport(DEFAULT_DATA);

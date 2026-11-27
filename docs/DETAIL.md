@@ -1,4 +1,4 @@
-# @forxiucn/secops-reporter — security incident report
+# @nullbug/secops-reporter — security incident report
 
 ## Where the plugin appears
 
@@ -22,7 +22,7 @@ is stored in this browser and drives:
 Generated reports pick it up through the second argument:
 
 ```js
-import { renderSecurityReport, DEFAULT_DATA } from '@forxiucn/secops-reporter/template';
+import { renderSecurityReport, DEFAULT_DATA } from '@nullbug/secops-reporter/template';
 
 const html = renderSecurityReport({ en, zh }, { logo: 'https://example.com/logo.svg' });
 ```
@@ -37,7 +37,7 @@ no network access at all.
 ## Bilingual output
 
 ```js
-import { renderSecurityReport, DEFAULT_DATA } from '@forxiucn/secops-reporter/template';
+import { renderSecurityReport, DEFAULT_DATA } from '@nullbug/secops-reporter/template';
 
 // One language
 const en = renderSecurityReport(DEFAULT_DATA);

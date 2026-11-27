@@ -1,5 +1,5 @@
 {
-  "name": "@forxiucn/secops-reporter",
+  "name": "@nullbug/secops-reporter",
   "version": "1.0.0",
   "type": "module",
   "description": "Bilingual (EN/中文), evidence-graded Bitrise-style security-incident report template for DeepSeek Harness. Render one self-contained HTML report (inline CSS/JS, no network), customize the top-left logo, and choose whether the plugin appears in Settings, the sidebar, or both.",
