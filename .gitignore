@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+.tnpm/
+npm-debug.log
+.DS_Store
+# dev-only, not part of the published package
+contrib/

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "安全事件报告",
+    "description": "中英双语、证据分级的 Bitrise 风格安全事件报告模板。可在设置里更换报告左上角的 logo，并决定本插件是否出现在左侧菜单；默认入口在「设置」中。",
+    "detail": "docs/DETAIL.md"
+  }
+}

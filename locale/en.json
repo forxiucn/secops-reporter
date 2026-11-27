@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Security incident report",
+    "description": "A bilingual, evidence-graded Bitrise-style security-incident report template. Replace the report's top-left logo and choose whether the plugin also appears in the sidebar; the default entry lives in Settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

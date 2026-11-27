@@ -1,0 +1,57 @@
+{
+  "name": "@forxiucn/secops-reporter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bilingual (EN/中文), evidence-graded Bitrise-style security-incident report template for DeepSeek Harness. Render one self-contained HTML report (inline CSS/JS, no network), customize the top-left logo, and choose whether the plugin appears in Settings, the sidebar, or both.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "security-report",
+    "incident-report",
+    "security-operations",
+    "secops",
+    "bilingual",
+    "template"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/",
+    "tag": "latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/forxiucn/secops-reporter.git"
+  },
+  "homepage": "https://github.com/forxiucn/secops-reporter#readme",
+  "exports": {
+    ".": "./index.js",
+    "./template": "./template.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "template.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

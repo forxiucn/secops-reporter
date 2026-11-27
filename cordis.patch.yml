@@ -1,0 +1,3 @@
+- insert:
+    - id: security-report
+      name: '@forxiucn/secops-reporter'

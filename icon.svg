@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- shield shape -->
+  <path d="M18 4 L30 10 L30 20 C30 27 24 32 18 34 C12 32 6 27 6 20 L6 10 Z" fill="#e74c3c" opacity="0.9"/>
+  <!-- checkmark inside -->
+  <path d="M13 19 L17 23 L24 14" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
