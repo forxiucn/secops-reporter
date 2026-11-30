@@ -4,6 +4,17 @@
 > A bilingual (EN / 中文), evidence-graded Bitrise-style security-incident report
 > template for DeepSeek Harness.
 
+![报告效果（顶部）](./assets/report-top.jpg)
+![报告效果（中部）](./assets/report-mid.jpg)
+![设置页](./assets/settings-page.jpg)
+
+## 宿主版本要求 / Harness version
+
+- **DeepSeek Harness `≥ 0.1.0`**（本包在 `0.1.0-rc.7` 开发并验证）；npm 侧
+  要求 **Node.js ≥ 22**（宿主运行时自带 Node ≥ 22）。
+- Requires **DeepSeek Harness ≥ 0.1.0** (developed & verified on `0.1.0-rc.7`);
+  the host runtime ships Node ≥ 22, matching the package's `engines` field.
+
 把一份结构化的"事故台账"渲染成**单个自包含 HTML 文件**——内联 CSS、内联 JS、
 内嵌 SVG sprite，**零网络请求**。页面顶部可一键切换 EN / 中文；左上角 logo
 可自定义；插件默认出现在「设置」里，是否出现在左侧菜单由你决定。
