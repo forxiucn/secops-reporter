@@ -22,6 +22,13 @@ dsh plugin add @nullbug/secops-reporter
 # 桌面端：插件页 → 添加插件 → 输入 @nullbug/secops-reporter → 安装
 ```
 
+**从市场装（目录收录后）**：装好 DSH 市场的「发现」目录（`dshmarket`）后，
+搜索 `secops-reporter`，点安装即可；它指向的就是上面的 npm 包。
+
+After the catalog lists it, install from the DSH market (Discover tab,
+`dshmarket`): search `secops-reporter` and click install — it resolves to the
+npm package above.
+
 装完即出现在「设置 → 安全事件报告」页。客户端模块是新的 JS 代际，**装完请重启一次
 DSH** 才会加载。
 
@@ -29,6 +36,13 @@ Installing loads a settings page. The client half is a new JS generation, so
 **restart DSH once** after installing.
 
 ## 使用 / Usage
+
+**最快上手**：在 Agent 会话里说一句「用安全事件报告模板，把这份台账渲染成中英双语
+HTML，logo 用 …」，Agent 直接调用 `renderSecurityReport` 给你一个自包含文件。
+
+**Quickest start**: in an agent session, just say "render this ledger with the
+security-report template as bilingual HTML" — the agent calls
+`renderSecurityReport` and hands you one self-contained file.
 
 ### 生成报告 / Render a report
 
