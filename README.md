@@ -104,10 +104,13 @@ renderSecurityReport({ en, zh }, { logo: '…', brandName: 'Acme' });
 
 ## 更新 / Changelog
 
-- **1.0.3** — 修复设置页 / 左侧入口不显示的问题：client 模块工厂 id 与 npm 包名
-  不一致（`@local/security-report` → `@nullbug/secops-reporter`），导致宿主按包名
-  登记 boot 条目时找不到该 client 模块；同时补上 `dsh.client.inject` 声明，让宿主
-  先激活 settings / sidebar 宿主包再注入 `ctx.slots`。装完请重启一次 DSH。
+- **1.0.3** — 修复设置页 / 左侧入口不显示的问题，两处叠加：
+  ① `dsh.client.inject` 原为空数组，宿主不会激活 settings / sidebar 宿主包，
+     client 模块拿不到 `ctx.slots`；补上 `@deepseek-ai/dsh-client-ui-{slots,settings,sidebar}`。
+  ② client 工厂 id 写成本地模板遗留的 `@local/security-report`，而宿主按**包名**登记
+     boot 条目，导致该 client 模块根本没被加载。npm 包把工厂 id 改为包名
+     `@nullbug/secops-reporter`；**本地（`@local/`）插件则须保证工厂 id 等于 profile
+     里登记的那个包名（即 `@local/...` 那个），不要照抄模板里的占位名**。装完请重启一次 DSH。
 - **1.0.1** — 增加 `engines` 版本要求（node ≥ 22 / dsh ≥ 0.1.0）与 README 截图。
 - **1.0.0** — 首个公开版本。
 
