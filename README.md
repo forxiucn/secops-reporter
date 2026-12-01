@@ -102,6 +102,15 @@ renderSecurityReport({ en, zh }, { logo: '…', brandName: 'Acme' });
 - `.` (`./index.js`) — 宿主半部（空 `apply`；宿主不占资源）。
 - `./locale/*.json`、`./icon` — 插件市场 / 宿主显示用的元数据。
 
+## 更新 / Changelog
+
+- **1.0.3** — 修复设置页 / 左侧入口不显示的问题：client 模块工厂 id 与 npm 包名
+  不一致（`@local/security-report` → `@nullbug/secops-reporter`），导致宿主按包名
+  登记 boot 条目时找不到该 client 模块；同时补上 `dsh.client.inject` 声明，让宿主
+  先激活 settings / sidebar 宿主包再注入 `ctx.slots`。装完请重启一次 DSH。
+- **1.0.1** — 增加 `engines` 版本要求（node ≥ 22 / dsh ≥ 0.1.0）与 README 截图。
+- **1.0.0** — 首个公开版本。
+
 ## 许可 / License
 
 Apache-2.0. See [LICENSE](./LICENSE).
