@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/security-report',
+  id: '@nullbug/secops-reporter',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
